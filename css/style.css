@@ -1,0 +1,139 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #fff8e1; 
+    color: #333;
+    line-height: 1.6;
+}
+
+/* HEADER WITH BACKGROUND IMAGE */
+header {
+    background-image: url("../img/taco.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 350px; /* adjust as needed */
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 1rem;
+    position: relative;
+}
+
+
+header::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5); 
+    z-index: 0;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    z-index: 1;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.8);
+}
+
+header nav ul {
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+    text-align: center;
+    margin: 0;
+}
+
+header nav ul li {
+    display: inline-block;
+    margin-inline: 0.5rem;
+}
+
+
+header nav ul li a {
+    color: #fff;
+    text-decoration: none;
+}
+
+
+header nav ul li a:hover,
+header nav ul li a:focus {
+    text-decoration: underline;
+}
+
+
+
+
+header figure {
+    display: none; /* hide image if using as background */
+}
+
+/* MAIN CONTENT */
+main {
+    padding: 2rem;
+}
+
+h2 {
+    color: #d84315; 
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+}
+
+table caption {
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+}
+
+table, th, td {
+    border: 1px solid #ccc;
+}
+
+th, td {
+    padding: 0.75rem;
+    text-align: center;
+}
+
+thead {
+    background-color: #f57c00;
+    color: white;
+}
+
+tfoot {
+    background-color: #ffe0b2;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: #f57c00;
+    color: white;
+    margin-top: 2rem;
+}
+
+footer a {
+    color: #ffeb3b;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
