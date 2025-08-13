@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> TACO PAGE</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+    <h1> Contact us</h1>
+
+    <nav aria-label="primary navigation">
+        <ul>
+            <li>
+                <a href="/">Home</a>
+            </li>
+            <li>
+                <a href="/#about">About <abbr title="The Little Taco Shop"> LTS</abbr></a>
+            </li>
+            <li>
+                <a href="/#menu">Our Menu</a>
+            </li>
+            <li>
+                <a href="/#hours">store hours</a>
+            </li>
+        </ul>
+    </nav>
+
+
+    <figure>
+        <img src="img/r.jpeg" alt="tasty tacos" width="259" height="154"   loading="lazy">
+        <figcaption> Little taco shop</figcaption>
+    </figure>
+    </header>
+
+<br>
+<main>
+    <section>
+    <h2> Our contact form</h2>
+    <form action="https://httpbin.org/get" method="get">
+        <fieldset>
+            <legend> Send a message</legend>
+            <p>
+                <label for="name">Name:</label>
+                <input type="text" name="Name" id="Name" placeholder="your name"
+                 autocomplete="on" required autofocus>
+            </p>
+            <p>
+                <label for="email"> Email</label>
+                <input type="email" name="email" id="email" placeholder="random@email.com" required>
+            </p>
+            <p>
+                <label for="message"> Message</label>
+                <br>
+                <textarea name="message" id="message" cols="30" rows="10" placeholder="message"></textarea>
+            </p>
+            <br>
+            <button type="submit">send</button>
+        <button type="reset">Reset</button>
+        </fieldset>
+    </form>
+    </section>
+</main>
+<hr>
+   <section>
+    <h2> Our location</h2>
+    <address> 
+        magaritaville island reserve rivera <br>
+        baia petempich puerto morelos Mexico <br>
+        Colonia morelos 77580
+        <br><br>
+        phone: <a href="tel:+ 333333333">333-333-333 </a>
+    </address>
+   </section>
+<hr>
+<footer>
+<p>
+    <a href="#"> Back to top</a>
+</p>
+</footer>
+</body>
+</html>
